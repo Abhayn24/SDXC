@@ -1,0 +1,131 @@
+{
+  "jobs": [
+    {
+      "id": "mock-1",
+      "tokenNumber": "Q120",
+      "studentName": "Rahul Sharma",
+      "studentEmail": "rahul.s@university.edu",
+      "fileName": "Compiler_Design_Project.pdf",
+      "fileSize": "4.8 MB",
+      "pages": 18,
+      "copies": 2,
+      "isColor": false,
+      "paymentMethod": "gpay",
+      "paymentStatus": "completed",
+      "status": "completed",
+      "price": 72,
+      "createdAt": "2026-05-29T05:13:20.523Z",
+      "queuePosition": 0,
+      "estimatedWaitMinutes": 0,
+      "logs": [
+        "Job uploaded by student",
+        "Payment of ₹72 verified via GPay",
+        "Added to printing queue",
+        "Sent to printer (Xerox Laser Jet 4)",
+        "Document printed successfully",
+        "Picked up by Rahul Sharma"
+      ],
+      "notified": true
+    },
+    {
+      "id": "mock-2",
+      "tokenNumber": "Q121",
+      "studentName": "Priya Patel",
+      "studentEmail": "priya.patel@university.edu",
+      "fileName": "Resume_2026_Color.pdf",
+      "fileSize": "1.2 MB",
+      "pages": 2,
+      "copies": 5,
+      "isColor": true,
+      "paymentMethod": "upi",
+      "paymentStatus": "completed",
+      "status": "completed",
+      "price": 100,
+      "createdAt": "2026-05-29T05:28:20.524Z",
+      "queuePosition": 0,
+      "estimatedWaitMinutes": 0,
+      "logs": [
+        "Job uploaded by student",
+        "Payment of ₹100 verified via UPI",
+        "Added to printing queue",
+        "Document printed successfully in High-Quality Color",
+        "Picked up by Priya Patel"
+      ],
+      "notified": true
+    },
+    {
+      "id": "mock-3",
+      "tokenNumber": "Q122",
+      "studentName": "Amit Das",
+      "studentEmail": "amit.das@university.edu",
+      "fileName": "Database_Systems_Assgn.pdf",
+      "fileSize": "2.5 MB",
+      "pages": 8,
+      "copies": 1,
+      "isColor": false,
+      "paymentMethod": "phonepe",
+      "paymentStatus": "completed",
+      "status": "printing",
+      "price": 16,
+      "createdAt": "2026-05-29T05:43:20.524Z",
+      "queuePosition": 1,
+      "estimatedWaitMinutes": 2,
+      "logs": [
+        "Job uploaded by student",
+        "Payment of ₹16 verified via PhonePe",
+        "Added to printing queue",
+        "Job status updated to Printing"
+      ],
+      "notified": true
+    },
+    {
+      "id": "mock-4",
+      "tokenNumber": "Q123",
+      "studentName": "Sneha Reddy",
+      "studentEmail": "sneha.reddy@university.edu",
+      "fileName": "Chemistry_Lab_Manual.pdf",
+      "fileSize": "8.4 MB",
+      "pages": 35,
+      "copies": 1,
+      "isColor": false,
+      "paymentMethod": "paytm",
+      "paymentStatus": "completed",
+      "status": "waiting",
+      "price": 70,
+      "createdAt": "2026-05-29T05:48:20.524Z",
+      "queuePosition": 2,
+      "estimatedWaitMinutes": 3,
+      "logs": [
+        "Job uploaded by student",
+        "Payment of ₹70 verified via Paytm",
+        "Added to printing queue"
+      ],
+      "notified": false
+    },
+    {
+      "id": "mock-5",
+      "tokenNumber": "Q124",
+      "studentName": "Vikram Malhotra",
+      "studentEmail": "v.malhotra@university.edu",
+      "fileName": "Seminar_Presentation_Slides.pdf",
+      "fileSize": "12.1 MB",
+      "pages": 15,
+      "copies": 2,
+      "isColor": true,
+      "paymentMethod": "gpay",
+      "paymentStatus": "completed",
+      "status": "waiting",
+      "price": 300,
+      "createdAt": "2026-05-29T05:53:20.524Z",
+      "queuePosition": 3,
+      "estimatedWaitMinutes": 6,
+      "logs": [
+        "Job uploaded by student",
+        "Payment of ₹300 verified via GPay",
+        "Added to printing queue"
+      ],
+      "notified": false
+    }
+  ],
+  "notifications": []
+}

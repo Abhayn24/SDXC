@@ -1,0 +1,6 @@
+{
+  "name": "Digital Xerox Queue",
+  "description": "A digital queue management system for university Xerox centers to reduce overcrowding, allowing students to upload documents, customize print settings, pay online, track status, and pickup via QR codes while staff manage queue workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
